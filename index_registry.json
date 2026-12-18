@@ -1,0 +1,23 @@
+{
+    "C:/Users/Hp/Desktop/RAG + Enterprise Data/week5_Assessment/Documents/hr_policy.pdf": {
+        "hash": "78e59b7fad6b02d03364938c14919f746426e353351d1a84d94db2be04224b3d",
+        "file_name": "hr_policy.pdf",
+        "created_date": "2026-12-17T01:41:46+00:00",
+        "last_synced_at": "2026-12-17T08:42:32.596953+00:00",
+        "chunks_count": 15
+    },
+    "C:/Users/Hp/Desktop/RAG + Enterprise Data/week5_Assessment/Documents/employee_handbook.docx": {
+        "hash": "3c1c460f68d0162538dc83e705fd054e6192b74538c355a76b078a5842d585ee",
+        "file_name": "employee_handbook.docx",
+        "created_date": "2026-12-17T01:41:46+00:00",
+        "last_synced_at": "2026-12-17T08:42:32.633802+00:00",
+        "chunks_count": 62
+    },
+    "C:/Users/Hp/Desktop/RAG + Enterprise Data/week5_Assessment/Documents/company_data.xlsx": {
+        "hash": "df9a50e8ab5721156b5c35d7aeca96d58c4364559a2a74ea3158d03b4cc854ad",
+        "file_name": "company_data.xlsx",
+        "created_date": "2026-12-17T01:41:46+00:00",
+        "last_synced_at": "2026-12-17T08:42:32.673046+00:00",
+        "chunks_count": 84
+    }
+}
